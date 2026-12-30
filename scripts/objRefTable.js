@@ -1,0 +1,70 @@
+const C3 = self.C3;
+self.C3_GetObjectRefTable = function () {
+	return [
+		C3.Plugins.Sprite,
+		C3.Behaviors.Platform,
+		C3.Behaviors.bound,
+		C3.Plugins.TiledBg,
+		C3.Behaviors.solid,
+		C3.Behaviors.jumpthru,
+		C3.Plugins.Text,
+		C3.Plugins.Touch,
+		C3.Plugins.System.Cnds.CompareVar,
+		C3.Plugins.System.Acts.AddVar,
+		C3.Plugins.System.Acts.Wait,
+		C3.Plugins.System.Acts.RecreateInitialObjects,
+		C3.Plugins.Sprite.Cnds.OnCollision,
+		C3.Plugins.Sprite.Acts.Destroy,
+		C3.Plugins.System.Cnds.EveryTick,
+		C3.Plugins.Text.Acts.SetText,
+		C3.Plugins.Sprite.Acts.SetAnimFrame,
+		C3.Plugins.System.Acts.RestartLayout,
+		C3.Plugins.System.Acts.ResetGlobals,
+		C3.Plugins.System.Acts.SubVar,
+		C3.Plugins.System.Cnds.OnLayoutStart,
+		C3.Plugins.System.Exps.random,
+		C3.Plugins.Touch.Cnds.IsTouchingObject,
+		C3.Behaviors.Platform.Acts.SimulateControl,
+		C3.Plugins.Sprite.Acts.SetMirrored
+	];
+};
+self.C3_JsPropNameTable = [
+	{Платформер: 0},
+	{BoundTo: 0},
+	{игрок: 0},
+	{Фон: 0},
+	{Твёрдый: 0},
+	{Пол: 0},
+	{СквознаяПлатформа: 0},
+	{Платформа: 0},
+	{Потолок: 0},
+	{Стена: 0},
+	{Валюта: 0},
+	{Монстр: 0},
+	{Счётчик: 0},
+	{Жизни: 0},
+	{Влево: 0},
+	{Тач: 0},
+	{вправо: 0},
+	{Прыжок: 0},
+	{Очки: 0},
+	{Следующий_Уровень: 0},
+	{HP: 0}
+];
+
+self.InstanceType = {
+	игрок: class extends self.ISpriteInstance {},
+	Фон: class extends self.ITiledBackgroundInstance {},
+	Пол: class extends self.ITiledBackgroundInstance {},
+	Платформа: class extends self.ITiledBackgroundInstance {},
+	Потолок: class extends self.ITiledBackgroundInstance {},
+	Стена: class extends self.ITiledBackgroundInstance {},
+	Валюта: class extends self.ISpriteInstance {},
+	Монстр: class extends self.ISpriteInstance {},
+	Счётчик: class extends self.ITextInstance {},
+	Жизни: class extends self.ISpriteInstance {},
+	Влево: class extends self.ISpriteInstance {},
+	Тач: class extends self.IInstance {},
+	вправо: class extends self.ISpriteInstance {},
+	Прыжок: class extends self.ISpriteInstance {}
+}
